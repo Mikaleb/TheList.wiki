@@ -1,4 +1,15 @@
 Last updated : May 2025
 
-> TODOIST
-
+| Feature                   | Todoist                           | TickTick                          | Microsoft To Do                   | Any.do                            | Things 3                                  |
+| ------------------------- | --------------------------------- | --------------------------------- | --------------------------------- | --------------------------------- | ----------------------------------------- |
+| Platform Availability     | iOS, Android, Web, macOS, Windows | iOS, Android, Web, macOS, Windows | iOS, Android, Web, macOS, Windows | iOS, Android, Web, macOS, Windows | iOS, macOS, iPad, Apple Watch, Vision Pro |
+| Free Plan?                | Yes                               | Yes                               | Yes                               | Yes                               | No                                        |
+| Collaboration Features?   | Yes                               | Yes                               | Yes                               | Yes                               | No                                        |
+| Calendar Integration?     | Yes (Google, others)              | Yes (Premium)                     | Yes (Outlook)                     | Yes (Google, iCloud, Outlook)     | Yes (Apple Calendar)                      |
+| Reminders?                | Yes                               | Yes                               | Yes                               | Yes (location-based in Premium)   | Yes                                       |
+| Habit Tracking?           | No                                | Yes                               | No                                | No                                | No                                        |
+| Pomodoro Timer?           | No                                | Yes                               | No                                | No                                | No                                        |
+| Natural Language Input?   | Yes                               | Yes                               | No                                | No                                | Weak                                      |
+| Kanban View?              | Yes                               | Yes                               | No                                | Yes                               | No                                        |
+| AI Features?              | Yes (Premium)                     | No                                | No                                | Yes (Premium)                     | No                                        |
+| One-Time Purchase Option? | No                                | No                                | No                                | No                                | Yes                                       |
