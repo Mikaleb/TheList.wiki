@@ -1,8 +1,8 @@
-Choice is going towards : 
+**Technology Choices:**
 
-- NextJS (React framework)
--- Reason: Initial reason being that I'm a VueJS developer and I want to learn around. Second reason: big projects are launched with it, so with the flow we go. Take Supabase for example.
+* **Next.js** (React framework)
+    * *Reasoning:* Primarily chosen as an opportunity to learn React (coming from Vue.js). Additionally, its adoption by major projects (like Supabase) suggests it's a strong choice for current development trends.
 
-- Capacitor (Compatibility iOS / Android)
--- Reason: They are the most serious tool on the market for it, and if we need to do a bit of Android / IOS dev, we can ship with it. <!> I'm not saying it's the best tool, we can go to Native Code if needed.
-
+* **Capacitor** (iOS / Android Compatibility)
+    * *Reasoning:* Selected as it appears to be a robust tool for bridging web applications to mobile platforms. It allows for incorporating native Android/iOS code if necessary.
+    * *Note:* While Capacitor is the initial choice, switching to fully native development remains an option if needed.
