@@ -2,7 +2,7 @@ Last updated : May 2025
 
 **Feature Comparison**
 
-| Feature                   | [Todoist](https://todoist.com/) | [TickTick](https://ticktick.com/) | [Microsoft To Do](https://to-do.microsoft.com/) | [Any.do](https://www.any.do/) | [Things 3](https://culturedcode.com/things/) |
+| Feature                   | [Todoist](https://todoist.com/) | [TickTick](https://ticktick.com/) | [Microsoft To Do](https://to-do.office.com/tasks/) | [Any.do](https://www.any.do/) | [Things 3](https://culturedcode.com/things/) |
 | ------------------------- | ------------------------------- | --------------------------------- | --------------------------------- | ----------------------------- | ----------------------------------------- |
 | Platform Availability     | iOS, Android, Web, macOS, Windows | iOS, Android, Web, macOS, Windows | iOS, Android, Web, macOS, Windows | iOS, Android, Web, macOS, Windows | iOS, macOS, iPad, Apple Watch, Vision Pro |
 | Free Plan?                | Yes                             | Yes                               | Yes                               | Yes                           | No                                        |
