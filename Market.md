@@ -1,6 +1,6 @@
 Last updated : May 2025
 
-**Feature Comparison**
+## Features
 
 | Feature                   | [Todoist](https://todoist.com/) | [TickTick](https://ticktick.com/) | [Microsoft To Do](https://to-do.office.com/tasks/) | [Any.do](https://www.any.do/) | [Things 3](https://culturedcode.com/things/) |
 | ------------------------- | ------------------------------- | --------------------------------- | --------------------------------- | ----------------------------- | ----------------------------------------- |
@@ -17,7 +17,7 @@ Last updated : May 2025
 | One-Time Purchase Option? | No                              | No                                | No                                | No                            | Yes                                       |
 | Country of origin         | 🇺🇸 USA                         | 🇨🇳 China                         | 🇺🇸 USA                           | 🇮🇱 Israel                    | 🇩🇪 Germany                               |
 
-**Pricing**
+## Pricing
 
 | App                     | Free Plan Details                                                                   | Entry-Level Paid Plan                                                   | Team/Collaboration Plan                   | One-Time Purchase Cost |
 | ----------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------- | ---------------------- |
@@ -26,3 +26,14 @@ Last updated : May 2025
 | Microsoft To Do         | Fully Free                                                                          | N/A                                                                   | N/A                                       | N/A                    |
 | [Any.do](http://Any.do) | Basic task management, reminders, daily planner                                     | Premium: $4.99/month (billed annually)                                  | Teams: $4.99/user/month (billed annually) | N/A                    |
 | Things 3                | N/A                                                                                 | iPhone & Watch: $9.99, iPad: $19.99, Mac: $49.99 (one-time purchase) | N/A                                       | ~$80 for all platforms |
+
+
+## 🔐 Data Privacy Overview
+
+| App              | Data Storage Location 🌍         | Encryption 🔒               | Compliance & Notes 📄                                        |
+|------------------|----------------------------------|-----------------------------|-------------------------------------------------------------|
+| **Todoist**      | 🇺🇸 US-based servers              | In transit & at rest        | GDPR compliant, third-party analytics used                  |
+| **TickTick**     | 🇨🇳 China-based servers           | Limited info available      | Privacy concerns due to jurisdiction; unclear practices     |
+| **Microsoft To Do** | 🇺🇸 / 🇪🇺 US & EU (depending on region) | Enterprise-grade encryption | Strong Microsoft 365 security, GDPR & ISO certified         |
+| **Any.do**       | 🇺🇸 AWS (US-based)                | AES 256-bit                 | Claims GDPR compliance, uses third-party services           |
+| **Things 3**     | 🖥 Local device only (by default) | Depends on device settings  | No default cloud sync, full user control over data storage  |
