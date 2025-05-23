@@ -1,6 +1,6 @@
 Last updated : May 2025
 
-## Features
+## ⚙️ Features
 
 | Feature                   | [Todoist](https://todoist.com/) | [TickTick](https://ticktick.com/) | [Microsoft To Do](https://to-do.office.com/tasks/) | [Any.do](https://www.any.do/) | [Things 3](https://culturedcode.com/things/) |
 | ------------------------- | ------------------------------- | --------------------------------- | --------------------------------- | ----------------------------- | ----------------------------------------- |
@@ -17,7 +17,7 @@ Last updated : May 2025
 | One-Time Purchase Option? | No                              | No                                | No                                | No                            | Yes                                       |
 | Country of origin         | 🇺🇸 USA                         | 🇨🇳 China                         | 🇺🇸 USA                           | 🇮🇱 Israel                    | 🇩🇪 Germany                               |
 
-## Pricing
+## 🏷️ Pricing
 
 | App                     | Free Plan Details                                                                   | Entry-Level Paid Plan                                                   | Team/Collaboration Plan                   | One-Time Purchase Cost |
 | ----------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------- | ---------------------- |
