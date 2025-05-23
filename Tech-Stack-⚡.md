@@ -1,14 +1,21 @@
 **Technology Choices:**
 
-Tech all around : 
-> React ⚛️
+---
 
-🧱 Architecture: 
-> TurboRepo
+### Tech all around  
+React ⚛️
 
-🌐 Web App: 
-> Next.js ⚛️⏭️
+---
 
-📱 Mobile App: 
-> Expo 🏕️ (React Native ⚛️📱) 
+### 🧱 Architecture  
+TurboRepo
 
+---
+
+### 🌐 Web App  
+Next.js ⚛️⏭️
+
+---
+
+### 📱 Mobile App  
+Expo 🏕️ (React Native ⚛️📱)
